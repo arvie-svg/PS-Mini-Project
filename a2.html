@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>Python Functions</title>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resource.html">Resources</a>
+            <a href="roadmap.html">Roadmap</a>
+            <a href="articles.html">Articles</a>
+        </nav>
+
+
+<body>
+
+<h1>Understanding Python Functions</h1>
+
+<p>
+    Functions are one of the basic building blocks of Python.
+    They help us organise code, avoid repetition and make
+    programs easier to understand.
+</p>
+
+<h2>1. What is a Function?</h2>
+
+<p>
+    A function is a reusable block of code that performs
+    a specific task whenever it is called.
+</p>
+
+<h2>2. Syntax of a Function</h2>
+
+<pre>
+def function_name():
+    # code to execute
+</pre>
+
+<h3>Understanding the Syntax</h3>
+
+<ul>
+    <li><b>def:</b> Keyword used to define a function.</li>
+    <li><b>function_name:</b> Name given to the function.</li>
+    <li><b>():</b> Parentheses used to hold parameters.</li>
+    <li><b>:</b> Marks the beginning of the function body.</li>
+    <li><b>Indentation:</b> Defines the code belonging to the function.</li>
+</ul>
+
+<h2>3. A Simple Example</h2>
+
+<pre>
+def greet():
+    print("Hello, World!")
+
+greet()
+</pre>
+
+<p>
+    Here, we define a function called greet().
+    When we call greet(), the code inside it executes
+    and displays Hello, World!
+</p>
+
+<h2>4. Functions with Parameters</h2>
+
+<p>
+    Parameters allow us to pass information into a function.
+</p>
+
+<pre>
+def greet(name):
+    print("Hello", name)
+
+greet("Alex")
+</pre>
+
+<p>
+    Here, name is a parameter, while "Alex" is the argument
+    passed when calling the function.
+</p>
+
+<h2>5. The return Statement</h2>
+
+<p>
+    The return statement sends a result back from a function.
+</p>
+
+<pre>
+def add(a, b):
+    return a + b
+
+result = add(5, 3)
+print(result)
+</pre>
+
+<p>
+    The function adds two numbers and returns their sum,
+    which is stored in the variable result.
+</p>
+
+<h2>6. Why Use Functions?</h2>
+
+<ul>
+    <li>Reduce repeated code.</li>
+    <li>Make programs organised and readable.</li>
+    <li>Allow code to be reused whenever needed.</li>
+    <li>Make debugging and maintenance easier.</li>
+</ul>
+
+<h2>Conclusion</h2>
+
+<p>
+    Functions help programmers divide large programs into
+    smaller, manageable tasks. They are essential for writing
+    clean and reusable Python code.
+</p>
+</body>
