@@ -1,0 +1,41 @@
+nav {
+    display: flex;
+    gap: 25px;
+    background-color: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a8d5ba;
+}
+
+
+body {
+    background-color: #E5E0C9;
+    font-family: Arial, sans-serif;
+    margin: 30px 60px;
+    color: #333;
+}
+
+h1 {
+    color: #222;
+}
+
+h2 {
+    color: #345b50;
+}
+
+p {
+    line-height: 1.6;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+}
